@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Selected mechanical design work by Emilee Del Cid, MIT mechanical engineering student.">
+<title>Emilee Del Cid | Mechanical Design</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to selected work</a>
+<header class="shell nav"><a class="mark" href="#top">Emilee Del Cid</a><nav aria-label="Main navigation"><a href="#projects">Work</a><a href="#studio">Studio</a><a href="#about">About</a></nav></header>
+<main id="top">
+<section class="shell hero">
+<div><p class="eyebrow">MIT Mechanical Engineering</p><h1>Hi, I’m Emilee.</h1><p class="intro">I’m a MechE student at MIT. I like taking things I use all the time, figuring out how they work, and asking how I’d make them better. Lately that’s meant a lot of time thinking about hair tools.</p><a class="button" href="#projects">See my projects</a></div>
+<figure class="hero-figure"><img src="assets/bare.webp" width="580" height="877" alt="Isometric CAD rendering of a perforated round brush barrel and its adapter before the bristles were added."><figcaption>Early barrel and adapter CAD · SolidWorks</figcaption></figure>
+</section>
+<section id="projects" class="shell project-index" aria-labelledby="projects-title">
+<p class="eyebrow">Engineering</p><h2 id="projects-title">Selected projects</h2>
+<div class="project-links">
+<a href="#work"><img src="assets/brush.webp" alt="" loading="lazy"><div><strong>Detachable round brush</strong><span>Product design · SolidWorks CFD</span></div></a>
+<a href="#cyclone"><span class="index-thumb" aria-hidden="true">CAD</span><div><strong>Cyclone separator</strong><span>Engineering research · Testing in progress</span></div></a>
+<a href="#flashlight"><img src="assets/flash.webp" alt="" loading="lazy"><div><strong>Machined flashlight</strong><span>MIT 2.670 · Mill and lathe</span></div></a>
+</div></section>
+<article id="work" class="shell project">
+<div class="project-top">
+<div><p class="eyebrow">Selected work / Independent design</p><h2>A brush that becomes a roller</h2><p class="intro">I wanted to blow out a section of hair and leave the same brush in as a roller while the curl sets. So I designed a round brush for the Shark FlexStyle that comes off the handle.</p></div>
+<dl><div><dt>Role</dt><dd>Mechanical design and airflow analysis</dd></div><div><dt>Tools</dt><dd>SolidWorks, Blender, Flow Simulation</dd></div><div><dt>Status</dt><dd>CAD and preliminary simulation</dd></div></dl>
+</div>
+<div class="research">
+<section><figure><img src="assets/brush.webp" width="388" height="255" alt="SolidWorks assembly showing the adapter and the staggered bristle tufts along the barrel." loading="lazy"><figcaption>SolidWorks assembly with bristle tufts</figcaption></figure><h3>How I made it attach</h3><p>I measured the stock FlexStyle attachments before drawing the adapter. I used a twisted-wire core to hold the bristles and a perforated barrel to give the air a way out along its length.</p></section>
+<section><figure class="flow"><img src="assets/flow.webp" width="438" height="586" alt="Preliminary velocity cut plot around the brush, with the inlet at the lower right." loading="lazy"><figcaption>Qualitative velocity cut plot</figcaption></figure><h3>Where does the air go?</h3><p>I kept the coil and bristles in the model so I could see how air moves around the assembly. I used <strong>8 L/s as a starting assumption</strong>, not a measured Shark flow rate. This first plot shows where air moves, not how evenly the vents perform.</p></section>
+</div>
+<aside class="next"><p class="eyebrow">Next validation</p><p>I want to see whether a different vent pattern makes the airflow more even. I’ll compare flow near the base, middle, and tip and see whether that pattern holds at different assumed inlet flow rates.</p></aside>
+<aside class="next"><p class="eyebrow">Separate concept · planned prototype</p><h3>A detachable Coandă roller</h3><p>Inspired by <a href="https://www.sharkninja.com/shark-flexstyle-1.25-auto-wrap-curlers/XSKHD4CA.html">Shark’s FlexStyle Auto-Wrap Curlers</a>, I plan to prototype a barrel that uses airflow to wrap hair, then detaches from the handle and stays in place as a roller while the curl sets. This is separate from the round-brush CAD and has not been prototyped.</p></aside>
+</article>
+<article class="shell project extra" id="cyclone">
+<div class="project-top"><div><p class="eyebrow">Research and engineering</p><h2>Cyclone particle separator</h2><p class="intro">I worked on a system to recover airborne plastic particles during recycling. I compared several cyclone layouts, modeled the selected design, and designed an adapter around the limits of 3D printing.</p></div><dl><div><dt>Role</dt><dd>Concept selection, sizing, CAD and adapter design</dd></div><div><dt>Status</dt><dd>Testing in progress</dd></div></dl></div>
+</article>
+<article class="shell project extra" id="flashlight">
+<div class="project-top"><div><p class="eyebrow">Engineering / MIT 2.670</p><h2>Machined flashlight</h2><p class="intro">I started with stock cut on the bandsaw and machined the flashlight parts myself on the mill and lathe, including the threads.</p></div><dl><div><dt>Role</dt><dd>Individual fabrication</dd></div><div><dt>Tools</dt><dd>Bandsaw, mill, lathe</dd></div><div><dt>Status</dt><dd>Assembled and shown lit</dd></div></dl></div>
+<div class="research"><section><figure><img src="assets/flash.webp" alt="Assembled machined flashlight switched on."><figcaption>Assembled flashlight, switched on</figcaption></figure></section><section><figure><img src="assets/thread.webp" alt="Close-up of the flashlight component with external threads and a knurled band."><figcaption>Turned component with an external thread and knurled band</figcaption></figure></section></div>
+<aside class="next"><p class="eyebrow">What I learned</p><p>This was where I learned to go from raw stock to an assembled part on my own.</p></aside>
+</article>
+<section class="shell project" id="aura">
+<p class="eyebrow">Upcoming research / IAP 2027</p>
+<h2>AURA Lab UROP</h2>
+<p class="intro">I’m preparing for an undergraduate research project on shape-memory alloy (SMA) actuators. I’m currently reading the background material and expect to work hands-on with morphing wings and how they attach. The project has not started yet.</p>
+</section>
+<section class="shell project" id="studio"><p class="eyebrow">Outside engineering</p><h2>Studio</h2><p class="intro">A few things I make outside of engineering.</p><div class="research gallery"><figure><img src="assets/pitcher.webp" alt="Ceramic pitcher with a curved handle and carved floral details." loading="lazy"><figcaption>Ceramic pitcher with carved floral detail</figcaption></figure><figure><img src="assets/bird.webp" alt="Painting of a green and blue bird with a long curved tail." loading="lazy"><figcaption>Bird painting</figcaption></figure></div>
+<figure class="room-feature"><img src="assets/room-layout.webp" alt="Isometric CAD view of a shared room with two beds, two desks, wardrobes and shelves arranged around the windows and column." width="1040" height="882" loading="lazy"><figcaption><strong>Room layout in CAD</strong><span>I modeled the room and furniture so I could see how everything fit together in 3D.</span></figcaption></figure>
+</section>
+<section id="about" class="shell about about-with-photo"><div><p class="eyebrow">About</p><h2>Emilee Del Cid</h2><p class="about-bio">I’m studying mechanical engineering at MIT. I’m especially interested in beauty tools and consumer products because I get to think about both how they work and what it’s actually like to use them. Outside the shop, I paint and make ceramics.</p></div><figure class="about-portrait"><img src="assets/emilee-portrait.png" alt="Portrait of Emilee Del Cid" width="560" height="733" loading="lazy"></figure></section>
+</main>
+<footer class="shell footer"><span>Emilee Del Cid · Mechanical Design</span><a href="#top">Back to top</a></footer>
+</body></html>
